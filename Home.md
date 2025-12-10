@@ -41,18 +41,12 @@ HealthPal is built on a modern, decoupled **client-server architecture**, utiliz
 
 Use the links below to quickly access detailed documentation sections.
 
-[Local Development Setup](https://github.com/MuathHassoun/HealthPal/wiki/Local-Development-Setup): Step-by-step instructions to get the project running locally.
-
-[Architecture & Technology](https://github.com/MuathHassoun/HealthPal/wiki/Architecture-&-Technology): Technical design decisions, patterns, and system diagrams.
-
-[API Reference (Backend)](https://www.google.com/search?q=https://github.com/MuathHassoun/HealthPal/wiki/API-Reference-(Backend)): Full documentation of all REST API endpoints, examples, and error codes.
-
-[Data Models and Database](https://github.com/MuathHassoun/HealthPal/wiki/Data-Models-and-Database): Detailed schema, entity-relationship models, and persistence strategy.
-
-[Frontend (UI) Guide](https://github.com/MuathHassoun/HealthPal/wiki/Frontend-(UI)-Guide): Component structure, state management, and data fetching strategy.
-
-[Deployment & Operations](https://www.google.com/search?q=https://github.com/MuathHassoun/HealthPal/wiki/Deployment-%26-Operations-(Ops)): Details on CI/CD pipeline, hosting environment, and monitoring strategy.
-
-[Contribution & Governance](https://github.com/MuathHassoun/HealthPal/wiki/Contribution-&-Governance): Code standards, testing requirements, and pull request guidelines.
+- **[Local Development Setup](https://github.com/MuathHassoun/HealthPal/wiki/Local-Development-Setup):** Step-by-step instructions to get the project running locally.
+- **[Architecture & Technology](https://github.com/MuathHassoun/HealthPal/wiki/Architecture-&-Technology):** Technical design decisions, patterns, and system diagrams.
+- **[API Reference (Backend)](https://github.com/MuathHassoun/HealthPal/wiki/API-Reference-(Backend)):** Full documentation of all REST API endpoints, examples, and error codes.
+- **[Data Models and Database](https://github.com/MuathHassoun/HealthPal/wiki/Data-Models-and-Database):** Detailed schema, entity-relationship models, and persistence strategy.
+- **[Frontend (UI) Guide](https://github.com/MuathHassoun/HealthPal/wiki/Frontend-(UI)-Guide):** Component structure, state management, and data fetching strategy.
+- **[Deployment & Operations](https://github.com/MuathHassoun/HealthPal/wiki/Deployment-%26-Operations-(Ops)):** Details on CI/CD pipeline, hosting environment, and monitoring strategy.
+- **[Contribution & Governance](https://github.com/MuathHassoun/HealthPal/wiki/Contribution-&-Governance):** Code standards, testing requirements, and pull request guidelines.
 
 > **Note:** All new developers are strongly advised to begin with the **Local Development Setup** page.
