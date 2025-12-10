@@ -33,7 +33,7 @@ HealthPal is architected as a decoupled client-server application.
 
 Use the links below to quickly navigate to the area of the project you need:
 
-* **[[Architecture & Technology](https://www.google.com/search?q=link-to-page-2)](https://www.google.com/search?q=link-to-page-2):** Technical design decisions and patterns.
+* **[[Architecture & Technology](https://github.com/MuathHassoun/HealthPal/wiki/Architecture-&-Technology)](https://github.com/MuathHassoun/HealthPal/wiki/Architecture-&-Technology):** Technical design decisions and patterns.
 * **[[Local Development Setup](https://www.google.com/search?q=link-to-page-3)](https://www.google.com/search?q=link-to-page-3):** Steps to run the project locally.
 * **[[API Reference (Backend)](https://www.google.com/search?q=link-to-page-4)](https://www.google.com/search?q=link-to-page-4):** Full documentation of backend API endpoints.
 * **[[Deployment & Operations](https://www.google.com/search?q=link-to-page-6)](https://www.google.com/search?q=link-to-page-6):** Details on CI/CD, hosting, and monitoring.
