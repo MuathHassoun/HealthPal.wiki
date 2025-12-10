@@ -1,41 +1,52 @@
 # HealthPal Project Wiki: Overview
 
-HealthPal is a full-stack, open-source prototype for a modern digital health management system. Its purpose is to centralize patient data, streamline consultation scheduling, and provide essential community services such as health alerts and resource coordination.
+HealthPal is a **full-stack, open-source prototype** for a modern digital health management system. Its primary purpose is to centralize **patient data**, streamline **consultation scheduling**, and provide essential community services such as **health alerts** and **resource coordination**.
 
-## Project Mission
+---
 
-To demonstrate a modular, scalable, and responsive platform that connects healthcare providers and community members using contemporary web technologies.
+## Project Mission & Value
+
+The core mission is to deliver a **modular, scalable, and responsive platform** that seamlessly connects healthcare providers and community members using contemporary web technologies. HealthPal serves as a robust demonstration of a modern system built for both performance and maintainability.
+
+---
 
 ## Core Feature Summary
 
-HealthPal is built around five primary functional modules:
+HealthPal's functionality is structured around five primary operational modules.
 
-| Module                    | Description                                                           | Technical Focus                                             |
-| ------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------- |
-| **Patient Management**    | Secure CRUD operations for patient records and profiles.              | Sequelize ORM data modeling.                                |
-| **Consultations**         | Scheduling and management of appointments via an integrated calendar. | API routing and relational database queries.                |
-| **Alerts & Education**    | Dissemination of urgent health announcements and educational content. | Asynchronous data fetching and CMS integration placeholder. |
-| **Resource Coordination** | Simple inventory tracking for medicines and essential equipment.      | Dedicated REST endpoints with authentication.               |
-| **Fundraising & Support** | Public-facing display of donation campaigns and progress tracking.    | Public API access and state management on the UI.           |
+| Module | Primary Functionality | Implementation Focus |
+|:-------|:----------------------|:---------------------|
+| **Patient Management** | Secure **CRUD** (Create, Read, Update, Delete) for patient profiles and records. | **Sequelize ORM** data modeling and robust relational queries. |
+| **Consultations** | **Scheduling, tracking, and management** of appointments via an integrated interface. | Dedicated API routing and complex state management in the UI. |
+| **Alerts & Education** | Dissemination of urgent health announcements and educational content. | Asynchronous data fetching optimized for speed and display. |
+| **Resource Coordination** | Simple **inventory tracking** for medicines and essential equipment. | Dedicated **REST endpoints** secured with **JWT authentication**. |
+| **Fundraising & Support** | Public-facing display of donation campaigns and progress tracking. | Public API access and responsive UI component design. |
+
+---
 
 ## Technology Stack at a Glance
 
-HealthPal is architected as a decoupled client-server application.
+HealthPal is built on a modern, decoupled **client-server architecture**, utilizing the following core technologies.
 
-| Component       | Technology        | Primary Role                                         | Documentation Link                                                          |
-| --------------- | ----------------- | ---------------------------------------------------- | --------------------------------------------------------------------------- |
-| **Frontend**    | Next.js (React)   | Server-Side Rendered (SSR) user interface            | [[Architecture & Technology](https://www.google.com/search?q=link-to-page-2)](https://www.google.com/search?q=link-to-page-2) |
-| **Styling**     | Tailwind CSS      | Utility-first CSS framework for rapid UI development | [[Frontend (UI) Guide](https://www.google.com/search?q=link-to-page-7)](https://www.google.com/search?q=link-to-page-7)       |
-| **Backend API** | Node.js (Express) | RESTful API server and business logic layer          | [[API Reference (Backend)](https://www.google.com/search?q=link-to-page-4)](https://www.google.com/search?q=link-to-page-4)   |
-| **Database**    | MySQL / SQLite    | Data persistence handled via Sequelize ORM           | [[Data Models & Database](https://www.google.com/search?q=link-to-page-5)](https://www.google.com/search?q=link-to-page-5)    |
+| Component | Technology | Role |
+|:----------|:-----------|:-----|
+| **Frontend** | **Next.js (React)** | **Server-Side Rendered (SSR)** UI for optimal performance and SEO. |
+| **Backend API** | **Node.js (Express)** | **RESTful API** server handling all business logic and authentication. |
+| **Styling** | **Tailwind CSS** | Utility-first framework for rapid, consistent, and responsive UI design. |
+| **Database** | **MySQL / SQLite** | Data persistence managed by the **Sequelize ORM**. |
+
+---
 
 ## Wiki Navigation Guide
 
-Use the links below to quickly navigate to the area of the project you need:
+Use the links below to quickly access detailed documentation sections.
 
-* **[[Architecture & Technology](https://github.com/MuathHassoun/HealthPal/wiki/Architecture-&-Technology)](https://github.com/MuathHassoun/HealthPal/wiki/Architecture-&-Technology):** Technical design decisions and patterns.
-* **[[Local Development Setup](https://www.google.com/search?q=link-to-page-3)](https://www.google.com/search?q=link-to-page-3):** Steps to run the project locally.
-* **[[API Reference (Backend)](https://www.google.com/search?q=link-to-page-4)](https://www.google.com/search?q=link-to-page-4):** Full documentation of backend API endpoints.
-* **[[Deployment & Operations](https://www.google.com/search?q=link-to-page-6)](https://www.google.com/search?q=link-to-page-6):** Details on CI/CD, hosting, and monitoring.
+- **Local Development Setup:** Step-by-step instructions to get the project running locally.
+- **Architecture & Technology:** Technical design decisions, patterns, and system diagrams.
+- **API Reference (Backend):** Full documentation of all REST API endpoints, examples, and error codes.
+- **Data Models and Database:** Detailed schema, entity-relationship models, and persistence strategy.
+- **Frontend (UI) Guide:** Component structure, state management, and data fetching strategy.
+- **Deployment & Operations:** Details on CI/CD pipeline, hosting environment, and monitoring strategy.
+- **Contribution & Governance:** Code standards, testing requirements, and pull request guidelines.
 
-> **Note for new developers:** Start with the **Local Development Setup** page to configure your environment correctly.
+> **Note:** All new developers are strongly advised to begin with the **Local Development Setup** page.
