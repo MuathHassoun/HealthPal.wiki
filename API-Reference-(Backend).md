@@ -9,7 +9,7 @@ The HealthPal backend exposes a **RESTful API** built on Express.js. All resourc
 
 ## 1. Authentication and Authorization
 
-All endpoints marked as **(🔐 Protected)** require a **JSON Web Token (JWT)** to be passed in the request header.
+All endpoints marked as **(Protected)** require a **JSON Web Token (JWT)** to be passed in the request header.
 
 - **Header Format:** `Authorization: Bearer [your_jwt_token]`
 
