@@ -46,7 +46,6 @@ Use the links below to quickly access detailed documentation sections.
 - **[API Reference (Backend)](https://github.com/MuathHassoun/HealthPal/wiki/API-Reference-(Backend)):** Full documentation of all REST API endpoints, examples, and error codes.
 - **[Data Models and Database](https://github.com/MuathHassoun/HealthPal/wiki/Data-Models-and-Database):** Detailed schema, entity-relationship models, and persistence strategy.
 - **[Frontend (UI) Guide](https://github.com/MuathHassoun/HealthPal/wiki/Frontend-(UI)-Guide):** Component structure, state management, and data fetching strategy.
-- **[Deployment & Operations](https://github.com/MuathHassoun/HealthPal/wiki/Deployment-%26-Operations-(Ops)):** Details on CI/CD pipeline, hosting environment, and monitoring strategy.
 - **[Contribution & Governance](https://github.com/MuathHassoun/HealthPal/wiki/Contribution-&-Governance):** Code standards, testing requirements, and pull request guidelines.
 
 > **Note:** All new developers are strongly advised to begin with the **Local Development Setup** page.
